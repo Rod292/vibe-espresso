@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+.pio/
+build/
+data/
+*.bin
+*.key
+firmware/config_local.h
+app/*.xcodeproj/
+app/Local.xcconfig
+xcuserdata/
+DerivedData/

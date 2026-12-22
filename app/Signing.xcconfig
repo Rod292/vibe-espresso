@@ -1,0 +1,5 @@
+// Your Apple team and app identifier go in Local.xcconfig, which git ignores:
+//   DEVELOPMENT_TEAM = XXXXXXXXXX
+//   APP_ID = com.yourname.cafe
+APP_ID = com.example.cafe
+#include? "Local.xcconfig"
