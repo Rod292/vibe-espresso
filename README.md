@@ -75,6 +75,6 @@ Everything else is designed for but untested. See [docs/ADAPTING.md](docs/ADAPTI
 ## Licence
 
 [GPL-3.0](LICENSE). Use it, change it, share it; if you distribute a modified version, share its source too.
-The e-ink firmware uses [GxEPD2](https://github.com/ZinggJM/GxEPD2), itself GPL-3.0. The fonts are under the [SIL Open Font License](tools/fonts/OFL.txt).
+The e-ink firmware has to be GPL-3.0, because it uses [GxEPD2](https://github.com/ZinggJM/GxEPD2). The rest follows for simplicity. The fonts are under the [SIL Open Font License](tools/fonts/OFL.txt).
 
 Not affiliated with Lelit, DF64, Bookoo, Shelly, M5Stack, Seeed or Anthropic. Their names only say what was used.

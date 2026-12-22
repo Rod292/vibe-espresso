@@ -8,7 +8,7 @@
 #define SCALE_NONE 0
 #define SCALE_BOOKOO 1         // Bookoo Themis / Themis Mini. Tested.
 #define PLUG_NONE 0
-#define PLUG_SHELLY_GEN2 1     // Shelly Plus / Gen2 / Gen3 / Gen4 plugs. Tested on a Plug S Gen3.
+#define PLUG_SHELLY_GEN2 1     // Tested on a Plug S Gen3. Should suit Shelly Plus, Gen2 and Gen4 plugs.
 #define PLUG_SHELLY_GEN1 2     // First-generation Shelly Plug / Plug S. Untested.
 #define PLUG_TASMOTA 3         // Any plug running Tasmota with energy monitoring. Untested.
 
@@ -42,7 +42,11 @@
 #ifndef TIMEZONE                               // POSIX format, for example "EST5EDT,M3.2.0,M11.1.0"
 #define TIMEZONE "GMT0BST,M3.5.0/1,M10.5.0"
 #endif
-#ifndef WEATHER_CITY                           // e-ink standby screen (Open-Meteo, no account needed)
+// Weather on the e-ink standby screen (Open-Meteo, no account needed). Set all three together.
+#if defined(WEATHER_CITY) != defined(WEATHER_LATITUDE) || defined(WEATHER_CITY) != defined(WEATHER_LONGITUDE)
+#error "Set WEATHER_CITY, WEATHER_LATITUDE and WEATHER_LONGITUDE together in config_local.h"
+#endif
+#ifndef WEATHER_CITY
 #define WEATHER_CITY "LONDON"
 #define WEATHER_LATITUDE "51.51"
 #define WEATHER_LONGITUDE "-0.13"

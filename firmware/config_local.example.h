@@ -11,8 +11,9 @@
 #define GRINDER_STEP 0.5f
 #define GRINDER_START 15.0f
 
-#define PLUG_DRIVER PLUG_SHELLY_GEN2
-#define PLUG_HOST "shellyplugsg3-xxxxxxxxxxxx"   // or the plug's IP address
+// Only if you have a smart plug: remove the "//" and put its name or IP address.
+// #define PLUG_DRIVER PLUG_SHELLY_GEN2
+// #define PLUG_HOST "shellyplugsg3-xxxxxxxxxxxx"
 
 #define TIMEZONE "GMT0BST,M3.5.0/1,M10.5.0"
 #define WEATHER_CITY "LONDON"

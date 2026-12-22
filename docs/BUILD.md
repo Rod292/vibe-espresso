@@ -18,7 +18,7 @@ cp firmware/config_local.example.h firmware/config_local.h
 ```
 
 Open `firmware/config_local.h` and change the machine, the grinder, the plug address, the time zone and the city.
-Don't know something yet? Leave the default. Git ignores this file.
+Don't know something yet, or don't have a part? Delete the line, and the default from `config.h` applies. Git ignores this file.
 
 To find the plug's address, open its page in the Shelly app under device information. Give it a fixed address in your router if you can.
 
@@ -32,7 +32,8 @@ pio run                 # the first build downloads the tools and takes a few mi
 pio run -t upload
 ```
 
-If the port isn't found: unplug it, hold the small button under the round label, plug it back in, release, and upload again.
+If the port isn't found, try another cable (many only charge), then put the M5Dial in download mode as described in
+[M5Stack's documentation](https://docs.m5stack.com/en/core/M5Dial) and upload again.
 
 > The first build creates a random password for wireless updates in `~/.config/espresso-hub/`. Keep that folder:
 > without it you need USB again. Never share it, nor a compiled `.bin`, which contains it.

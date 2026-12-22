@@ -27,7 +27,7 @@ Prices are what the reference build cost in October 2026, before shipping. Check
 Acaia, Felicita, Decent, Eureka Precisa and others, and its code is a good reference. A scale without Bluetooth can't work.
 
 **Plug.** It must *measure power* and answer on the local network.
-- Shelly Plus, Gen2, Gen3 or Gen4: same local API as the tested one. Pick the model for your country's sockets.
+- Shelly Plus, Gen2, other Gen3 or Gen4 plugs should use the same local API, but only the Plug S Gen3 is tested. Pick the model for your country's sockets.
 - First-generation Shelly, or any plug running Tasmota: drivers included, untested.
 - Plugs that only switch on and off, such as Philips Hue, can't be used.
 
