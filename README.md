@@ -35,13 +35,13 @@ This is what the reference build uses, with the prices paid in October 2026, bef
 
 | Part | Price | Needed? |
 |---|---|---|
-| M5Stack M5Dial v1.1 (the hub) | €39.39 | **Yes** |
-| M5Stack IMU Unit, MPU6886, U095 (vibration) | €8.49 | **Yes** |
-| Bookoo Themis Mini (Bluetooth scale) | €129.99 | For weight, stock and grind advice |
-| Shelly Plug S Gen3 (power) | €20.99 | For heating, on/off and milk detection |
-| Seeed reTerminal E1001 (7.5" e-ink) | €91.39 | Optional, purely for comfort |
+| M5Stack M5Dial v1.1 (the hub) | $42 (€39.39) | **Yes** |
+| M5Stack IMU Unit, MPU6886, U095 (vibration) | $9 (€8.49) | **Yes** |
+| Bookoo Themis Mini (Bluetooth scale) | $139 (€129.99) | For weight, stock and grind advice |
+| Shelly Plug S Gen3 (power) | $22 (€20.99) | For heating, on/off and milk detection |
+| Seeed reTerminal E1001 (7.5" e-ink) | $98 (€91.39) | Optional, purely for comfort |
 
-All five: €290.25. The first three are enough for the core: €177.87. Add a 50 cm Grove cable and strong double-sided tape.
+All five: about $310 (€290.25). The first three are enough for the core: about $190 (€177.87). I paid in euros in October 2026, before shipping; dollars are converted at the December 2026 rate, so check your local price. Add a 50 cm Grove cable and strong double-sided tape.
 Alternatives and advice: [docs/PARTS.md](docs/PARTS.md).
 
 ## Will it work with my machine?

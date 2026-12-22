@@ -1,24 +1,24 @@
 # Parts
 
-Prices are what the reference build cost in October 2026, before shipping. Check them before you order.
+Prices are what the reference build cost in October 2026, before shipping. They were paid in euros; dollars are converted at the December 2026 rate. Check them before you order.
 
 ## Reference build (tested)
 
 | Part | Price | Why this one |
 |---|---|---|
-| M5Stack **M5Dial v1.1** | €39.39 | Round screen, knob, button, Wi-Fi, Bluetooth and Grove ports in one finished object |
-| M5Stack **IMU Unit** MPU6886 (U095) | €8.49 | Plugs in with one cable and is small enough to tape near the pump |
-| **Bookoo Themis Mini** | €129.99 | Published Bluetooth protocol, fits under a cup |
-| **Shelly Plug S Gen3** | €20.99 | Measures power, answers locally, no cloud account needed |
-| **Seeed reTerminal E1001** | €91.39 | 7.5" e-ink with battery, buttons and case |
-| 50 cm Grove cables, two | €2.20 | The one in the box is short |
-| 3M VHB double-sided tape | about €5 | The sensor must be held rigidly. Foam tape absorbs the vibration |
+| M5Stack **M5Dial v1.1** | $42 (€39.39) | Round screen, knob, button, Wi-Fi, Bluetooth and Grove ports in one finished object |
+| M5Stack **IMU Unit** MPU6886 (U095) | $9 (€8.49) | Plugs in with one cable and is small enough to tape near the pump |
+| **Bookoo Themis Mini** | $139 (€129.99) | Published Bluetooth protocol, fits under a cup |
+| **Shelly Plug S Gen3** | $22 (€20.99) | Measures power, answers locally, no cloud account needed |
+| **Seeed reTerminal E1001** | $98 (€91.39) | 7.5" e-ink with battery, buttons and case |
+| 50 cm Grove cables, two | $2 (€2.20) | The one in the box is short |
+| 3M VHB double-sided tape | about $5 | The sensor must be held rigidly. Foam tape absorbs the vibration |
 
 ## Where to start
 
-- **Cheapest useful version, €48:** M5Dial and vibration sensor. It times the pump, but without a scale it logs no coffee by itself: you confirm each one in the app.
-- **Core version, €178:** add the scale. Automatic log, curves, stock and grind advice.
-- **Full version, €290:** add the plug and the e-ink screen.
+- **Cheapest useful version, about $51 (€48):** M5Dial and vibration sensor. It times the pump, but without a scale it logs no coffee by itself: you confirm each one in the app.
+- **Core version, about $190 (€178):** add the scale. Automatic log, curves, stock and grind advice.
+- **Full version, about $310 (€290):** add the plug and the e-ink screen.
 
 ## Alternatives
 
