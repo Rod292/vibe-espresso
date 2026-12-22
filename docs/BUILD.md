@@ -76,7 +76,7 @@ pio run -t upload
 ```
 
 Set its Wi-Fi the same way, through **Espresso-Screen**. This replaces the original SenseCraft firmware; Seeed's
-[web tool](https://sensecraft-hmi-docs.seeed.cc/en/guides/firmware-update) puts it back.
+[web tool](https://sensecraft-hmi-docs.seeed.cc/en/guides/getting_started/#firmware-update) puts it back.
 
 Buttons: the arrows change coffee, green changes drink, and holding green shows the details of the bag.
 When the machine is off, the screen shows the weather, sleeps, and looks at the hub every five minutes.
